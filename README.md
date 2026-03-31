@@ -50,30 +50,45 @@ It demonstrates building a secure web application with authentication and basic 
 ```bash
 git clone https://github.com/Abdullaheiiiid/School-Web-Application.git
 
-2. Run the project
-Open using IntelliJ or Eclipse
-Run the main Spring Boot class
-3. Open in browser
+```
 
-http://localhost:8080
+### 2. Run the project
 
-🔑 Default Credentials
-Username: user
-Password: 1234
+- Open using IntelliJ or Eclipse
+- Run the main Spring Boot class
 
-Username: admin
-Password: 4321
+### 3. Open in browser
 
-🧠 What I'm Learning
-Spring Security authentication flow
-Backend architecture (Controller → Service → Repository)
-Session handling
-Using Thymeleaf with backend
-📈 Future Plans
-Add database (MySQL / PostgreSQL)
-Build real frontend (React or similar)
-Create REST APIs
-Improve scalability
-⭐ Note
+- http://localhost:8080
 
-This project is still in progress and will be updated continuously.
+---
+
+##🔑 Default Credentials
+
+- Username: user
+- Password: 1234
+
+- Username: admin
+- Password: 4321
+
+---
+
+##🧠 What I'm Learning
+- Spring Security authentication flow
+- Backend architecture (Controller → Service → Repository)
+- Session handling
+- Using Thymeleaf with backend
+
+---
+
+##📈 Future Plans
+- Add database (MySQL / PostgreSQL)
+- Build real frontend (React or similar)
+- Create REST APIs
+- Improve scalability
+
+---
+  
+##⭐ Note
+
+- This project is still in progress and will be updated continuously.
